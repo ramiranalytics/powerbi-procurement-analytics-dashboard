@@ -1,2 +1,2 @@
-# powerbi-procurement-analytics-dashboard
-Interactive Procurement Analytics Dashboard built in Power BI for monitoring procurement spend, supplier compliance, cost savings, order performance, and delivery efficiency.
+<img width="898" height="2268" alt="image" src="https://github.com/user-attachments/assets/45e44297-bf02-4831-8486-3f646978055e" />
+
